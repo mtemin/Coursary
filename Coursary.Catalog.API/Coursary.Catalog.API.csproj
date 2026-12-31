@@ -9,6 +9,8 @@
 
     <ItemGroup>
         <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.6"/>
+        <PackageReference Include="MongoDB.EntityFrameworkCore" Version="10.1.0" />
+        <PackageReference Include="NewId" Version="4.0.1" />
     </ItemGroup>
 
     <ItemGroup>
