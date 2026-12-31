@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+  </Folder>
+  <Folder Name="/src/" />
+  <Folder Name="/src/services/" />
+  <Folder Name="/src/services/catalog/">
+    <Project Path="Coursary.Catalog.API/Coursary.Catalog.API.csproj" />
+  </Folder>
+</Solution>
