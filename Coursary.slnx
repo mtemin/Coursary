@@ -8,4 +8,7 @@
   <Folder Name="/src/services/catalog/">
     <Project Path="Coursary.Catalog.API/Coursary.Catalog.API.csproj" />
   </Folder>
+  <Folder Name="/src/shared/">
+    <Project Path="Coursary.Shared/Coursary.Shared.csproj" />
+  </Folder>
 </Solution>
